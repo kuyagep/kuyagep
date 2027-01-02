@@ -199,7 +199,9 @@ I specialize in building PHP applications for websites and web apps. As a conten
 
 ## Blog posts
 
-<!-- BLOG-POST-LIST:START --><table><tr><td><a href="https://www.youtube.com/watch?v=fHZPpsxFihQ"><img width="140px" src="http://img.youtube.com/vi/fHZPpsxFihQ/maxresdefault.jpg"></a></td>
+<!-- BLOG-POST-LIST:START --><table><tr><td><a href="https://www.youtube.com/shorts/XarktuChjAU"><img width="140px" src="http://img.youtube.com/vi/XarktuChjAU/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/XarktuChjAU">Kinain daw ng aso ang assignment ko 😂 #Shorts</a><br/>Jan 2, 2027</td></tr></table>
+<table><tr><td><a href="https://www.youtube.com/watch?v=fHZPpsxFihQ"><img width="140px" src="http://img.youtube.com/vi/fHZPpsxFihQ/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=fHZPpsxFihQ">PILIPINAS KONG MAHAL</a><br/>Nov 10, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/watch?v=mzgWtu9HaV8"><img width="140px" src="http://img.youtube.com/vi/mzgWtu9HaV8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=mzgWtu9HaV8">DAVAO REGION HYMN ENGLISH</a><br/>Nov 10, 2026</td></tr></table>
@@ -207,8 +209,6 @@ I specialize in building PHP applications for websites and web apps. As a conten
 <td><a href="https://www.youtube.com/watch?v=WoPp4ycqj6o">Ang Matuwid na Landas: A Song of Faith, Hope, and a Life Guided by God</a><br/>Sep 1, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/watch?v=aEEQGMKsoH0"><img width="140px" src="http://img.youtube.com/vi/aEEQGMKsoH0/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=aEEQGMKsoH0">PRAYER FOR WEMINARS, TRAININGS, OR WORKSHOPS</a><br/>Jul 1, 2026</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/watch?v=huHDJYc88tU"><img width="140px" src="http://img.youtube.com/vi/huHDJYc88tU/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=huHDJYc88tU">PAANO GUMAWA NG SIMPLE WEB PAGE</a><br/>May 4, 2026</td></tr></table>
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
